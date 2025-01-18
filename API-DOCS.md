@@ -1,8 +1,3 @@
----
-title: Patchwork Archive API Docs
-lang: en-US
-outline: deep
----
 # Patchwork Archive API
 
 > Version MIT
